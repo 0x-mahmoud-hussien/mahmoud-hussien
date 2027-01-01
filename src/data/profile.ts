@@ -5,7 +5,7 @@ export const profile = {
   status: "Actively practicing and solving rooms and challenges on TryHackMe, CyberDefenders, and HackTheBox to sharpen my SOC skills",
   bio: `I'm an aspiring SOC Analyst passionate about blue teaming, digital forensics, and threat hunting.`,
   location: "Egypt",
-  openToWork: true,
+  openToWork: false,
 
   stats: {
     writeups: 51,
