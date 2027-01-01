@@ -1,11 +1,9 @@
 export const profile = {
   name: "Mahmoud Hussien",
   handle: "mh_", // used as logo monogram
-  title: "Junior SOC Analyst",
+  title: "Aspiring SOC Analyst",
   status: "Actively practicing and solving rooms and challenges on TryHackMe, CyberDefenders, and HackTheBox to sharpen my SOC skills",
-  bio: `I'm a Junior SOC Analyst passionate about blue teaming, digital forensics, and threat hunting.
-I solve challenges on TryHackMe, CyberDefenders, and HackTheBox — and I document every one of them here,
-because writing a writeup is how I prove I understood it.`,
+  bio: `I'm an aspiring SOC Analyst passionate about blue teaming, digital forensics, and threat hunting.`,
   location: "Egypt",
   openToWork: true,
 
