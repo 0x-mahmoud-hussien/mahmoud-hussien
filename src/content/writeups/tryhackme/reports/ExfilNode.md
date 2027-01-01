@@ -418,7 +418,7 @@ The one that matters is the folder inside `Public`: it is the one that contains 
 ```
 /home/liam/Public
 ```
-![Answer](../iimagesmgs/ExfilNode-11.png)
+![Answer](../images/ExfilNode-11.png)
 
 ---
 
