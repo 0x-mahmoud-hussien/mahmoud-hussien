@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Mahmoud Abdel-Maqsoud Hussein",
+  name: "Mahmoud Abdel-Maqsoud Hussien",
   handle: "mh_", // used as logo monogram
   title: "Aspiring SOC Analyst",
   status: "Actively practicing and solving rooms and challenges on TryHackMe, CyberDefenders, and HackTheBox to sharpen my SOC skills",
